@@ -11,10 +11,10 @@
   "homepage": "https://splang.shantopaul.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/shantopaul/SP-Language"
+    "url": "https://github.com/splangfoundation/vscode-splang"
   },
   "bugs": {
-    "url": "https://github.com/shantopaul/SP-Language/issues"
+    "url": "https://github.com/splangfoundation/vscode-splang/issues"
   },
   "engines": {
     "vscode": "^1.75.0"
